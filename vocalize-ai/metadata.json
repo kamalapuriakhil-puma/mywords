@@ -1,0 +1,7 @@
+{
+  "name": "Vocalize AI",
+  "description": "A high-fidelity speech generation studio powered by Gemini 2.5 Flash TTS, supporting single and multi-speaker conversations with high-quality PCM output.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
